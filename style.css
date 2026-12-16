@@ -482,3 +482,8 @@ section.reveal.is-visible {
 .back-btn { background: #9575CD; border-color: #7E57C2; }
 .highlight-box { border-left-color: #F9A825; }
 h2 { border-bottom: 3px solid #FFD54F; padding-bottom: 8px; }
+
+/* Captures du logiciel MediaTech */
+.capture { margin: 20px 0; text-align: center; }
+.capture img { display: block; margin: 0 auto 8px; height: auto; border-radius: 10px; box-shadow: 4px 4px 0 rgba(94, 58, 140, 0.3); }
+.capture figcaption { color: #7E6A9B; font-weight: 600; }
